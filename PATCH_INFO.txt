@@ -1,0 +1,20 @@
+PATCH: 0086A
+PATCH0080 STABILITY FIX - no functional change beyond 79C; prepared for backend AgentLink fix.
+
+
+[PATCH 0081] WEB: Institutional Admin Upload + Multi-Agent Knowledge Linking + Agent Links (admin UI)
+
+
+[PATCH 0082] WEB: Admin Links button + Agent-to-Agent delegate UI; RAG summary fallback.
+
+
+[PATCH 0083] WEB: Delegate now sends source_agent_id; Admin links supports delegate.
+
+
+[PATCH 0084] WEB HOTFIX: unchanged from PATCH83; compatible with API PATCH84.
+
+
+[PATCH 0085] WEB: Chat upload intent prompt + shows agent name in chat; Admin upload false-error fix.
+
+
+[PATCH 0086A] WEB: Admin 'upload to agent' sends intent='agent'. Chat already surfaces upload error messages.
